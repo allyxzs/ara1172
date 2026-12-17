@@ -1,0 +1,65 @@
+[
+  {
+    "date": "2026-12-11",
+    "energy": 5,
+    "mobility_minutes": 20,
+    "barriers": 4,
+    "wins": 1,
+    "routine_done": 3,
+    "routine_total": 5
+  },
+  {
+    "date": "2026-12-12",
+    "energy": 6,
+    "mobility_minutes": 25,
+    "barriers": 3,
+    "wins": 2,
+    "routine_done": 4,
+    "routine_total": 5
+  },
+  {
+    "date": "2026-12-13",
+    "energy": 6,
+    "mobility_minutes": 30,
+    "barriers": 3,
+    "wins": 2,
+    "routine_done": 4,
+    "routine_total": 5
+  },
+  {
+    "date": "2026-12-14",
+    "energy": 7,
+    "mobility_minutes": 32,
+    "barriers": 2,
+    "wins": 3,
+    "routine_done": 5,
+    "routine_total": 5
+  },
+  {
+    "date": "2026-12-15",
+    "energy": 7,
+    "mobility_minutes": 35,
+    "barriers": 2,
+    "wins": 3,
+    "routine_done": 4,
+    "routine_total": 5
+  },
+  {
+    "date": "2026-12-16",
+    "energy": 8,
+    "mobility_minutes": 40,
+    "barriers": 1,
+    "wins": 4,
+    "routine_done": 5,
+    "routine_total": 5
+  },
+  {
+    "date": "2026-12-17",
+    "energy": 8,
+    "mobility_minutes": 42,
+    "barriers": 1,
+    "wins": 4,
+    "routine_done": 5,
+    "routine_total": 5
+  }
+]
